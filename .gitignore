@@ -19,3 +19,10 @@ output/
 .vite/
 *.docx
 *.zip
+
+# 此公开仓库仅发布静态展示站点。
+/*
+!/.gitignore
+!/.github/
+!/frontend/
+!/GITHUB-PAGES.md
