@@ -1,0 +1,22 @@
+{
+  "ru": {
+    "site": "Лифтовые решения", "pageTitle": "Лифтовые решения · Соединяем здания и людей", "navigation": "Навигация по сайту", "home": "Главная", "cases": "Проекты", "services": "Услуги", "consultation": "Связаться с нами", "language": "Выберите язык", "eyebrow": "ЛИФТЫ И РЕШЕНИЯ ДЛЯ ЗДАНИЙ",
+    "heading": ["Транспорт в зданиях", "и решения для него"], "description": "От городских достопримечательностей до повседневных пространств — лифты и эскалаторы, которые соединяют здания и людей.", "explore": "Посмотреть проекты", "serviceAction": "Наши услуги", "scenarios": "ЖИЛЫЕ / КОММЕРЧЕСКИЕ / ОБЩЕСТВЕННЫЕ ЗДАНИЯ", "imageCaption": "ГОРОДА РАСТУТ. ЖИЗНЬ ДВИЖЕТСЯ ВПЕРЁД.", "statement": "Соединяем здания и людей", "casesDescription": "Проекты для разных типов зданий", "servicesDescription": "Монтаж · Обслуживание · Модернизация"
+  },
+  "th": {
+    "site": "โซลูชันลิฟต์", "pageTitle": "โซลูชันลิฟต์ · เชื่อมอาคารและผู้คน", "navigation": "เมนูเว็บไซต์", "home": "หน้าแรก", "cases": "ผลงานโครงการ", "services": "บริการวิศวกรรม", "consultation": "ติดต่อสอบถาม", "language": "เลือกภาษา", "eyebrow": "โซลูชันลิฟต์และอาคาร",
+    "heading": ["โซลูชันการสัญจร", "ภายในอาคาร"], "description": "ตั้งแต่อาคารสำคัญของเมืองไปจนถึงพื้นที่ในชีวิตประจำวัน ค้นพบโซลูชันลิฟต์และบันไดเลื่อนที่เชื่อมอาคารกับผู้คน", "explore": "ดูผลงานโครงการ", "serviceAction": "ดูบริการวิศวกรรม", "scenarios": "ที่อยู่อาศัย / อาคารพาณิชย์ / อาคารสาธารณะ", "imageCaption": "เมืองเติบโต ชีวิตก้าวไปข้างหน้า", "statement": "เชื่อมอาคารและผู้คน", "casesDescription": "สำรวจโครงการสำหรับอาคารหลากหลายประเภท", "servicesDescription": "ติดตั้ง · บำรุงรักษา · ปรับปรุงลิฟต์"
+  },
+  "ar": {
+    "site": "حلول المصاعد", "pageTitle": "حلول المصاعد · نصل المباني بالناس", "navigation": "التنقل في الموقع", "home": "الرئيسية", "cases": "المشاريع", "services": "الخدمات الهندسية", "consultation": "تواصل معنا", "language": "اختر اللغة", "eyebrow": "حلول المصاعد والمباني",
+    "heading": ["حلول النقل", "داخل المباني"], "description": "من معالم المدن إلى المساحات اليومية، اكتشف حلول المصاعد والسلالم المتحركة التي تصل المباني بالناس.", "explore": "استكشف المشاريع", "serviceAction": "خدماتنا الهندسية", "scenarios": "مبانٍ سكنية / تجارية / عامة", "imageCaption": "ترتقي المدن وتمضي الحياة قدماً", "statement": "نصل المباني بالناس", "casesDescription": "اكتشف مشاريع لمختلف أنواع المباني", "servicesDescription": "تركيب · صيانة · تحديث"
+  },
+  "ms": {
+    "site": "Penyelesaian Lif", "pageTitle": "Penyelesaian Lif · Menghubungkan Bangunan dan Manusia", "navigation": "Navigasi laman", "home": "Utama", "cases": "Projek", "services": "Perkhidmatan", "consultation": "Hubungi kami", "language": "Pilih bahasa", "eyebrow": "PENYELESAIAN LIF DAN BANGUNAN",
+    "heading": ["Penyelesaian pengangkutan", "dalam bangunan"], "description": "Daripada mercu tanda bandar hingga ruang harian, terokai penyelesaian lif dan eskalator yang menghubungkan bangunan dan manusia.", "explore": "Terokai projek", "serviceAction": "Perkhidmatan kami", "scenarios": "KEDIAMAN / KOMERSIAL / BANGUNAN AWAM", "imageCaption": "BANDAR MEMBANGUN. KEHIDUPAN TERUS MAJU.", "statement": "Menghubungkan bangunan dan manusia", "casesDescription": "Temui projek untuk pelbagai jenis bangunan", "servicesDescription": "Pemasangan · Penyelenggaraan · Pemodenan"
+  },
+  "vi": {
+    "site": "Giải pháp thang máy", "pageTitle": "Giải pháp thang máy · Kết nối tòa nhà và con người", "navigation": "Điều hướng trang web", "home": "Trang chủ", "cases": "Dự án", "services": "Dịch vụ kỹ thuật", "consultation": "Liên hệ tư vấn", "language": "Chọn ngôn ngữ", "eyebrow": "GIẢI PHÁP THANG MÁY VÀ TÒA NHÀ",
+    "heading": ["Giải pháp di chuyển", "trong tòa nhà"], "description": "Từ công trình biểu tượng đến không gian hằng ngày, khám phá các giải pháp thang máy và thang cuốn kết nối tòa nhà với con người.", "explore": "Khám phá dự án", "serviceAction": "Dịch vụ kỹ thuật", "scenarios": "NHÀ Ở / THƯƠNG MẠI / CÔNG TRÌNH CÔNG CỘNG", "imageCaption": "ĐÔ THỊ VƯƠN CAO. CUỘC SỐNG TIẾN BƯỚC.", "statement": "Kết nối tòa nhà và con người", "casesDescription": "Khám phá dự án cho nhiều loại công trình", "servicesDescription": "Lắp đặt · Bảo trì · Cải tạo"
+  }
+}

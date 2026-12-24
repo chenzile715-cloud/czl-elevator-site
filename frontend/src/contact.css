@@ -1,0 +1,121 @@
+.contact-site { min-height: 100vh; background: #f4f5f0; color: #203b36; }
+.contact-site .site-header { background: #fafbf7; }
+.contact-main { display: grid; grid-template-columns: .86fr 1.14fr; gap: clamp(40px, 6vw, 100px); align-items: start; padding-top: 78px; padding-bottom: 86px; }
+.contact-intro { padding-top: 17px; }
+.contact-intro .section-kicker { color: #809286; font-size: 10px; letter-spacing: .12em; margin: 0 0 23px; line-height: 1.8; }
+.contact-intro h1 { font-size: clamp(32px, 3.3vw, 50px); line-height: 1.45; letter-spacing: -.02em; font-weight: 500; margin: 0; }
+.contact-intro h1 > span { display: block; }
+.contact-lead { max-width: 340px; font-size: 13px; line-height: 2; color: #7a8980; margin: 26px 0 0; }
+.contact-steps { margin-top: 48px; max-width: 345px; }
+.contact-steps > div { display: flex; gap: 21px; padding: 23px 0; border-top: 1px solid #dbe2d8; }
+.contact-steps > div > span { font-size: 10px; padding-top: 4px; color: #94a396; }
+.contact-steps h2 { margin: 0; font-size: 14px; font-weight: 500; }
+.contact-steps p { margin: 10px 0 0; font-size: 11px; line-height: 1.9; color: #829084; }
+.contact-cases { display: flex; justify-content: space-between; max-width: 345px; padding: 18px 0; margin-top: 17px; border-bottom: 1px solid #c8d2c6; text-decoration: none; font-size: 12px; }
+.contact-cases > span { font-size: 20px; }
+.contact-panel { border: 1px solid #e0e5db; background: #fff; padding: 36px 37px 30px; box-shadow: 0 16px 48px #253e2d06; scroll-margin-top: 24px; }
+.contact-panel-number { display: block; font-size: 9px; letter-spacing: .14em; color: #899c8c; }
+.contact-panel-heading h2 { margin: 13px 0 11px; font-size: 25px; font-weight: 500; }
+.contact-panel-heading p { margin: 0; font-size: 11px; line-height: 1.8; color: #849184; }
+.contact-fields { border: 0; padding: 0; margin: 30px 0 0; min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+.contact-field { display: flex; flex-direction: column; min-width: 0; }
+.contact-field > label, .contact-methods legend { margin-bottom: 10px; font-size: 12px; font-weight: 500; color: #354c3f; line-height: 1.7; }
+.required-mark { color: #a2694e; margin-left: 4px; }
+.optional-mark { font-size: 10px; font-weight: 400; color: #96a092; margin-left: 7px; }
+.contact-field input { width: 100%; min-height: 48px; border: 1px solid #dbe2d7; border-radius: 0; background: #fbfcf9; color: #213e36; font: inherit; font-size: 12px; padding: 13px 14px; transition: border-color .2s, box-shadow .2s; }
+.contact-field input::placeholder { color: #a3aca1; font-size: 11px; }
+.contact-field input:focus { outline: none; border-color: #698471; box-shadow: 0 0 0 3px #69847114; }
+.contact-field input[aria-invalid="true"] { border-color: #b76c53; }
+.contact-field input:disabled { opacity: .7; }
+.contact-methods { padding: 0; margin: 0; border: 0; min-width: 0; }
+.contact-methods legend { padding: 0; margin-bottom: 0; }
+.contact-hint { font-size: 10px; color: #8c998b; line-height: 1.8; margin: 5px 0 12px; }
+.contact-methods > .contact-hint:last-of-type { margin: 9px 0 0; }
+.contact-form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.contact-methods .contact-field > label { font-size: 11px; color: #7d8d7e; margin-bottom: 8px; }
+.field-error { color: #a25b44; font-size: 11px; line-height: 1.7; margin: 8px 0 0; }
+.contact-request-error { color: #9b503d; background: #fcf1eb; border: 1px solid #efdbcf; padding: 13px 15px; font-size: 12px; line-height: 1.8; margin: 0; }
+.contact-submit { display: flex; justify-content: space-between; align-items: center; gap: 24px; width: 100%; border: 1px solid #294d40; min-height: 51px; background: #294d40; color: #fff; font: inherit; font-size: 12px; padding: 13px 19px; cursor: pointer; transition: background .2s; }
+.contact-submit:hover { background: #1c3a2f; }
+.contact-submit > span:last-child { font-size: 21px; line-height: 1; }
+.contact-fields:disabled .contact-submit { cursor: wait; opacity: .6; }
+.contact-submit:disabled { cursor: not-allowed; background: #8d9e92; border-color: #8d9e92; opacity: .65; }
+.contact-use-note { text-align: center; font-size: 10px; line-height: 1.8; color: #93a08f; margin: -12px 0 0; }
+.contact-site a:focus-visible, .contact-site button:focus-visible { outline: 2px solid #829c87; outline-offset: 4px; }
+.contact-success { outline: none; }
+.contact-success-mark { display: grid; place-items: center; background: #edf3e9; color: #3c624b; width: 55px; height: 55px; border-radius: 50%; font-size: 26px; margin-bottom: 23px; }
+.contact-success h2 { font-size: 25px; font-weight: 500; line-height: 1.5; margin: 0 0 15px; }
+.contact-success > p { font-size: 12px; line-height: 1.9; color: #82907f; margin: 0 0 20px; }
+.contact-reference { font-size: 11px; color: #7b8d7b; padding: 14px 0; border-block: 1px solid #e1e7dc; }
+.contact-reference strong { margin-left: 15px; font-weight: 500; color: #375443; }
+.contact-summary { width: 100%; border-collapse: collapse; font-size: 12px; margin: 13px 0 25px; table-layout: fixed; }
+.contact-summary th, .contact-summary td { text-align: left; padding: 12px 0; border-bottom: 1px solid #eef1e9; line-height: 1.8; vertical-align: top; overflow-wrap: anywhere; }
+.contact-summary th { width: 34%; font-weight: 400; color: #85937f; padding-right: 14px; }
+.contact-back { display: block; text-align: center; font-size: 12px; text-decoration: none; padding: 20px 0 0; }
+.contact-footer { display: flex; align-items: center; justify-content: space-between; gap: 24px; border-top: 1px solid #dbe2d5; padding-top: 26px; padding-bottom: 27px; color: #82917e; font-size: 10px; line-height: 1.8; }
+.contact-footer a { text-decoration: none; flex-shrink: 0; }
+.privacy-agreement { padding: 18px; background: #f6f8f2; border: 1px solid #e1e7dc; }
+.privacy-open { border: 0; padding: 0; background: transparent; color: #355c46; font: inherit; font-size: 12px; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+.privacy-checkbox { display: flex; align-items: flex-start; gap: 10px; font-size: 11px; color: #526851; line-height: 1.9; }
+.privacy-checkbox input { margin: 5px 0 0; flex-shrink: 0; accent-color: #355c46; }
+.privacy-dialog { border: 1px solid #dce3d6; padding: 0; width: min(780px, calc(100% - 32px)); max-height: calc(100dvh - 40px); overflow: hidden; color: #263f32; background: #fff; }
+.privacy-dialog[open] { display: flex; flex-direction: column; }
+.privacy-dialog::backdrop { background: #0b231cbb; backdrop-filter: blur(4px); }
+.privacy-dialog-header { display: flex; justify-content: space-between; align-items: center; padding: 20px 28px; gap: 20px; border-bottom: 1px solid #e1e7dc; flex-shrink: 0; }
+.privacy-dialog-header h2 { margin: 0; font-size: 22px; font-weight: 500; }
+.privacy-dialog-header button { width: 36px; height: 36px; border: 0; background: none; color: inherit; cursor: pointer; font-size: 28px; }
+.privacy-dialog-scroll { overflow-y: auto; overscroll-behavior: contain; padding: 24px 30px; height: min(52dvh, 520px); flex-shrink: 1; min-height: 0; scrollbar-gutter: stable; }
+.privacy-dialog-scroll:focus-visible { outline: 2px solid #9bac95; outline-offset: -3px; }
+.privacy-content { color: #4c624e; font-size: 13px; line-height: 1.95; }
+.privacy-content .privacy-version { margin: 0 0 17px; color: #8b9982; font-size: 11px; }
+.privacy-content h2 { font-size: 16px; font-weight: 500; margin: 28px 0 10px; color: #2b4735; }
+.privacy-content p { margin: 0 0 13px; overflow-wrap: anywhere; }
+.privacy-content .privacy-contact-note { margin: 27px 0 0; padding: 18px; background: #f4f7ee; }
+.privacy-dialog-actions { padding: 15px 28px 20px; border-top: 1px solid #e1e7dc; flex-shrink: 0; }
+.privacy-dialog-actions > p { margin: 0 0 12px; font-size: 11px; line-height: 1.8; color: #84947d; }
+.privacy-dialog-actions > div { display: flex; align-items: center; justify-content: flex-end; gap: 15px; }
+.privacy-dialog-actions .contact-submit { width: auto; min-width: 190px; }
+.privacy-cancel { border: 1px solid #d5decf; background: #fff; color: #586b50; padding: 15px 20px; min-height: 51px; font: inherit; font-size: 12px; cursor: pointer; }
+.privacy-page { max-width: 880px; padding-top: 55px; padding-bottom: 65px; }
+.privacy-page > h1 { font-size: 34px; font-weight: 500; margin: 0 0 28px; }
+.privacy-page .contact-cases { margin-top: 36px; }
+
+@media (max-width: 1050px) {
+  .contact-main { gap: 35px; }
+  .contact-panel { padding: 30px 27px; }
+}
+
+@media (max-width: 800px) {
+  .contact-main { grid-template-columns: 1fr; padding-top: 38px; padding-bottom: 45px; gap: 30px; }
+  .contact-intro { padding: 0; }
+  .contact-intro h1 { font-size: 34px; }
+  .contact-intro .section-kicker { margin-bottom: 17px; }
+  .contact-lead { max-width: 520px; margin-top: 16px; }
+  .contact-steps { display: none; }
+  .contact-cases { max-width: none; margin-top: 15px; }
+  .contact-panel { padding: 27px 24px; }
+}
+
+@media (max-width: 700px) {
+  .contact-site .site-header { height: auto; min-height: 112px; flex-wrap: wrap; padding-top: 15px; padding-bottom: 0; row-gap: 0; }
+  .contact-site .site-brand { margin-right: auto; }
+  .contact-site .language-switch { margin-left: 0; }
+  .contact-site .site-nav { display: flex; order: 3; width: 100%; gap: 24px; height: 49px; overflow-x: auto; }
+  .contact-site .site-nav a { flex-shrink: 0; font-size: 11px; padding: 17px 0; }
+  .contact-form-row { grid-template-columns: 1fr; gap: 18px; }
+  .contact-panel { padding: 25px 20px; }
+  .contact-panel-heading h2 { font-size: 23px; }
+  .contact-field input { font-size: 16px; min-height: 48px; }
+  .contact-fields { gap: 22px; margin-top: 25px; }
+  .contact-footer { font-size: 9px; }
+  .privacy-agreement { padding: 14px; }
+  .privacy-dialog { width: calc(100% - 20px); max-height: calc(100dvh - 24px); }
+  .privacy-dialog-header { padding: 12px 18px; }
+  .privacy-dialog-header h2 { font-size: 19px; }
+  .privacy-dialog-scroll { padding: 18px 20px; height: 49dvh; }
+  .privacy-dialog-actions { padding: 12px 18px 17px; }
+  .privacy-dialog-actions > div { gap: 10px; }
+  .privacy-dialog-actions .contact-submit { min-width: 0; flex: 1; font-size: 11px; }
+  .privacy-cancel { padding: 12px; font-size: 11px; }
+  .privacy-page { padding-top: 32px; padding-bottom: 40px; }
+}

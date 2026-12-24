@@ -1,0 +1,61 @@
+html:not([lang^="zh"]) .home-brand > span:last-child { font-size: 22px; letter-spacing: .01em; line-height: 1.35; }
+html:not([lang^="zh"]) .home-content h1 { font-size: clamp(43px, 5.1vw, 76px); line-height: 1.2; letter-spacing: -.02em; overflow-wrap: break-word; }
+html:not([lang^="zh"]) .site-brand { font-size: 18px; letter-spacing: 0; white-space: normal; }
+html .home-navigation a, html .site-nav a { white-space: nowrap; }
+html .site-nav, html .home-navigation { gap: clamp(16px, 2.5vw, 38px); }
+html .floating-consultation span { max-width: 100%; overflow-wrap: break-word; }
+html[lang="th"] body { font-family: Tahoma, "Noto Sans Thai", sans-serif; }
+html[lang="ar"] body { font-family: Tahoma, Arial, sans-serif; }
+html[lang="ar"] .home-eyebrow, html[lang="ar"] .eyebrow, html[lang="ar"] .section-kicker,
+html[lang="ar"] .home-scenarios, html[lang="ar"] .hero-stats small { letter-spacing: 0; }
+html[dir="rtl"] .home-navigation { margin-left: 0; margin-right: auto; }
+html[dir="rtl"] .home-shade { background: linear-gradient(270deg, #07151deb 0%, #081720a8 30%, #08171e26 65%, #08161b05 100%), linear-gradient(0deg, #07131ee0 0%, #07131e22 27%, #07131e0a 70%, #07131e7a 100%); }
+html[dir="rtl"] .cases-hero:before { background: linear-gradient(270deg, #0a2023f5 0%, #0c2427db 30%, #0d23264d 72%, #0a191f26), linear-gradient(0deg, #0a1c21a6, transparent 55%); }
+html[dir="rtl"] .service-hero:before { background: linear-gradient(270deg, #102824ed 0%, #18312bd9 36%, #152b2d30 80%), linear-gradient(0deg, #0b211985, transparent 40%); }
+html[dir="rtl"] .project-button, html[dir="rtl"] .contact-summary th, html[dir="rtl"] .contact-summary td { text-align: right; }
+html[dir="rtl"] .home-feature { border-left: 0; border-right: 1px solid #ffffff26; }
+html[dir="rtl"] .home-feature-arrow { margin-left: 0; margin-right: auto; }
+html[dir="rtl"] .hero-stats > div { border-right: 0; border-left: 1px solid #ffffff2b; padding-right: 0; padding-left: 43px; }
+html[dir="rtl"] .hero-stats > div:last-child { border-left: 0; }
+html[dir="rtl"] .contact-field input[type="email"], html[dir="rtl"] .contact-field input[type="tel"], html[dir="rtl"] .contact-field input[type="number"] { direction: ltr; text-align: right; }
+html[dir="rtl"] .site-brand small, html[dir="rtl"] .home-brand small, html[dir="rtl"] .manufacturer-wordmark,
+html[dir="rtl"] .footer-brand, html[dir="rtl"] .contact-panel-number, html[dir="rtl"] .hero-caption,
+html[dir="rtl"] .home-statement > span { direction: ltr; unicode-bidi: isolate; }
+html[dir="rtl"] .original-description p { direction: ltr; text-align: left; }
+
+@media (max-width: 1100px) {
+  html .home-header { flex-wrap: wrap; height: auto; min-height: 130px; gap: 10px 20px; padding-top: 14px; }
+  html .home-navigation { order: 3; flex: 0 0 100%; height: 48px; margin: 0; overflow-x: auto; }
+  html .home-header > .site-language-selector { margin-inline-start: auto; }
+  html .site-header { height: auto; min-height: 118px; flex-wrap: wrap; gap: 12px 20px; padding-top: 16px; padding-bottom: 0; }
+  html .site-header > .site-language-selector { margin-inline-start: auto; }
+  html .site-nav { order: 3; width: 100%; height: 48px; overflow-x: auto; }
+  html .site-nav a { flex-shrink: 0; padding: 14px 0; }
+  html .home-content { padding-top: 198px; }
+}
+@media (max-width: 700px) {
+  html .home-header { column-gap: 12px; }
+  html .home-brand { max-width: calc(100% - 144px); min-height: 66px; height: auto; }
+  html .home-brand > span:last-child { font-size: 20px; line-height: 1.35; }
+  html:not([lang^="zh"]) .home-brand > span:last-child { font-size: 16px; overflow-wrap: break-word; }
+  html .home-brand small { font-size: 7px; letter-spacing: .06em; }
+  html .home-brand-mark, html .brand-mark { flex-shrink: 0; }
+  html .home-header > .site-language-selector { margin-inline-start: 0; }
+  html .site-header { gap: 12px; }
+  html .site-brand { max-width: calc(100% - 144px); margin: 0; font-size: 15px; line-height: 1.4; }
+  html:not([lang^="zh"]) .site-brand { font-size: 15px; }
+  html .site-brand small { font-size: 7px; letter-spacing: .04em; }
+  html .home-navigation, html .site-nav { gap: 24px; }
+  html .home-navigation a, html .site-nav a { font-size: 11px; }
+  html .home-content { padding-top: 210px; }
+  html:not([lang^="zh"]) .home-content h1 { font-size: clamp(39px, 10vw, 64px); }
+  html .manufacturer-tabs { gap: 20px; flex-wrap: wrap; }
+  html .manufacturer-tabs button { padding-block: 12px; }
+  html .hero-stats small { letter-spacing: 0; line-height: 1.6; }
+  html .directory-heading { flex-wrap: wrap; }
+  html .service-anchor-nav > .page-width { overflow-x: auto; }
+  html .service-anchor-nav a { min-width: 100px; flex-shrink: 0; }
+  html[dir="rtl"] .home-feature { border: 0; padding: 0 0 0 14px; }
+  html[dir="rtl"] .home-feature:last-child { border-right: 1px solid #ffffff26; padding: 0 18px 0 0; }
+  html[dir="rtl"] .hero-stats > div { padding-left: 23px; }
+}

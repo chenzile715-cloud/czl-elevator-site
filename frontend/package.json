@@ -1,0 +1,17 @@
+{
+  "name": "website-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:pages": "node scripts/build-pages.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": { "vue": "3.5.47" },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "6.1.2",
+    "vite": "8.4.4"
+  }
+}
